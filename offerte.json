@@ -1,10 +1,18 @@
 [
   {
     "id": "fco-jfk-2027-03",
-    "tratta": "Roma FCO → New York JFK",
+    "tratta": "Roma (FCO) → New York (JFK)",
     "dettagli": "ITA Airways, Business, 25-30 marzo 2027",
     "prezzo": "da 6.000 € a coppia",
     "scadenza": "2027-03-25",
+    "link": "https://aviationeagle.co.uk/sconti"
+  },
+  {
+    "id": "trn-lgw-2027-03",
+    "tratta": "Torino (TRN) → Londra (LGW)",
+    "dettagli": "British Airways, Economy (Y), 19-21 marzo 2027",
+    "prezzo": "da 147 €",
+    "scadenza": "2027-03-19",
     "link": "https://aviationeagle.co.uk/sconti"
   }
 ]
