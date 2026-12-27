@@ -1,20 +1,65 @@
 [
   {
     "id": "fco-jfk-2027-03",
-    "tratta": "Roma (FCO) → New York (JFK)",
+    "tratta": "Roma FCO → New York JFK",
     "dettagli": "ITA Airways, Business, 25-30 marzo 2027",
     "prezzo": "da 6.000 € a coppia",
     "scadenza": "2027-03-25",
-    "link": "https://aviationeagle.co.uk/sconti"
+    "link": "https://aviationeagle.co.uk/sconti",
     "immagine": "https://conmigoadventure.it/wp-content/uploads/2025/11/dd05bddc197a1c9dba9ecb43e26b30af4dbcf4f9-1600x1066-1.jpg"
   },
   {
     "id": "trn-lgw-2027-03",
-    "tratta": "Torino (TRN) → Londra (LGW)",
+    "tratta": "Torino TRN → Londra LGW",
     "dettagli": "British Airways, Economy (Y), 19-21 marzo 2027",
     "prezzo": "da 147 €",
     "scadenza": "2027-03-19",
-    "link": "https://aviationeagle.co.uk/sconti"
+    "link": "https://aviationeagle.co.uk/sconti",
     "immagine": "https://www.hmtravel.it/wp-content/uploads/2026/11/9ccaa898-922f-471d-9edb-3a63b6f2f5a6.jpg"
+  },
+  {
+    "id": "mxp-bcn-2027-04",
+    "tratta": "Milano MXP → Barcellona BCN",
+    "dettagli": "ESEMPIO, non prenotabile. Economy, 9-12 aprile 2027",
+    "prezzo": "da 79 €",
+    "scadenza": "2027-04-09",
+    "link": "https://aviationeagle.co.uk/sconti",
+    "immagine": "https://www.hmtravel.it/wp-content/uploads/2026/11/9ccaa898-922f-471d-9edb-3a63b6f2f5a6.jpg"
+  },
+  {
+    "id": "nap-cdg-2027-05",
+    "tratta": "Napoli NAP → Parigi CDG",
+    "dettagli": "ESEMPIO, non prenotabile. Economy, 14-17 maggio 2027",
+    "prezzo": "da 109 €",
+    "scadenza": "2027-05-14",
+    "link": "https://aviationeagle.co.uk/sconti",
+    "immagine": "https://media-assets.ad-italia.it/photos/66a3839017c18023164a290f/1:1/w_3840,h_3840,c_limit/GettyImages-1443023434.jpg"
+  },
+  {
+    "id": "vce-ams-2027-05",
+    "tratta": "Venezia VCE → Amsterdam AMS",
+    "dettagli": "ESEMPIO, non prenotabile. Economy, 28-31 maggio 2027",
+    "prezzo": "da 119 €",
+    "scadenza": "2027-05-28",
+    "link": "https://aviationeagle.co.uk/sconti",
+    "immagine": "https://cdn.getyourguide.com/image/format=avif%2Cfit=cover%2Cgravity=auto%2Cquality=60/dam/BCC-2025-EXPLORER-AMSTERDAM-IN-APRIL-HEADER_MOBILE.jpg"
+  },
+  {
+    "id": "blq-ath-2027-06",
+    "tratta": "Bologna BLQ → Atene ATH",
+    "dettagli": "ESEMPIO, non prenotabile. Economy, 11-18 giugno 2027",
+    "prezzo": "da 135 €",
+    "scadenza": "2027-06-11",
+    "link": "https://aviationeagle.co.uk/sconti",
+    "immagine": "https://media.aviationeagle.co.uk/Aviation-Eagle-Compact-TM-RBG.png"
+  },
+  {
+    "id": "fco-hnd-2027-10",
+    "tratta": "Roma FCO → Tokyo HND",
+    "dettagli": "ESEMPIO, non prenotabile. Economy, 8-18 ottobre 2027",
+    "prezzo": "da 850 €",
+    "scadenza": "2027-10-08",
+    "link": "https://aviationeagle.co.uk/sconti",
+    "immagine": "https://media-assets.vanityfair.it/photos/644c24f7cd60f0ca3be60db8/master/pass/AdobeStock_251121174.jpeg"
   }
 ]
